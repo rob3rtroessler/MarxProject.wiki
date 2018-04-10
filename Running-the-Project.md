@@ -1,5 +1,3 @@
-# Running the Project
-
 This project requires that a [Flask server](http://flask.pocoo.org) be run within a [Python virtual environment](https://docs.python.org/3/library/venv.html).
 
 ## Setup
